@@ -1,0 +1,6 @@
+username,password,full_name,email,role
+admin,admin123,Project Admin,admin@example.com,admin
+user1,user123,Akash Patil,akash@example.com,user
+darshan,darshan123,Darshan Kumbhar,darshan@123.com,user
+aditya,12345,aditya walvekar,aditya@example.com,user
+abhi,abhi123,abhi patil,abhi@example.com,user
